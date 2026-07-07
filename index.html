@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <style>
+        body{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            gap:20px;
+            height:100vh;
+            background-color: rgb(17, 17, 117);
+        }
+        h1{
+            color:white;
+        }
+        input{
+            width:300px;
+            height:30px;
+        }
+        button{
+            height:30px;
+            width:300px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Weather App</h1>
+    <input type="text" id="city" placeholder="Enter city name">
+
+    <button onclick="getWeather()">
+        GetWeather
+    </button>
+
+    <p id="result"></p>
+    <script src="script.js"></script>
+
+</body>
+</html>
